@@ -12,7 +12,7 @@
     "info_wide4_6": false,
     "info_wide7_9": false,
     "info_wide": false,
-    "ent3_tall": true,
+    "ent3_tall": false,
     "ent4_tall": true
   },
   "sky": {
