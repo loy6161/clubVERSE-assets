@@ -319,6 +319,15 @@
       "motion": 8,
       "color": 15,
       "audiolink": 1
+    },
+    {
+      "name": "X'mas VERSE",
+      "roof": -1,
+      "ceiling": -1,
+      "fx": 5,
+      "motion": 0,
+      "color": 15,
+      "audiolink": 1
     }
   ],
   "sets": [
