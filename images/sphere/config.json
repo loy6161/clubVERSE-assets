@@ -323,7 +323,7 @@
     {
       "name": "X'mas VERSE",
       "roof": -1,
-      "ceiling": -1,
+      "ceiling": 24,
       "fx": 5,
       "motion": 0,
       "color": 15,
@@ -334,7 +334,7 @@
     {
       "name": "X'mas VERSE",
       "presets": [
-        -1,
+        24,
         -1,
         -1,
         -1
