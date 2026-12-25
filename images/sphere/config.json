@@ -344,13 +344,13 @@
       "name": "X'mas VERSE",
       "presets": [
         24,
-        -1,
+        24,
         -1,
         -1
       ],
       "memories": [
         "X'mas OP",
-        "",
+        "X'mas SOLO",
         "",
         ""
       ]
