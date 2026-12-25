@@ -43,8 +43,8 @@ const ROOF = [
   { v: 1, n: '客席側だけ開く', s: '' },
   { v: 3, n: 'ステージ側だけ開く', s: '' },
   { v: 2, n: '全開', s: '客席側＋ステージ側' }];
-const CEIL_NAMES = { 0: 'ガラス', 1: '天空', 2: 'プラネタリウム', 3: '宇宙', 5: '深海', 7: 'オーロラ', 9: '桜', 10: 'アリーナ', 11: '動画', 12: '廃墟', 13: '海辺', 15: '星空', 16: '中世', 17: '九龍城', 18: '砂浜', 19: '月夜', 20: '海底', 21: 'スタジアム', 22: '雪の街', 23: 'ハロウィン' };   // 23 = 2026-10-28
-const CEIL_GRAD = { 0: '#9fd3e6,#e8f6fb', 11: '#444,#999', 23: '#2a0f3a,#b8261c' };
+const CEIL_NAMES = { 0: 'ガラス', 1: '天空', 2: 'プラネタリウム', 3: '宇宙', 5: '深海', 7: 'オーロラ', 9: '桜', 10: 'アリーナ', 11: '動画', 12: '廃墟', 13: '海辺', 15: '星空', 16: '中世', 17: '九龍城', 18: '砂浜', 19: '月夜', 20: '海底', 21: 'スタジアム', 22: '雪の街', 23: 'ハロウィン', 24: 'クリスマスマーケット' };   // 23 = 2026-10-28, 24 = 2026-12-25
+const CEIL_GRAD = { 0: '#9fd3e6,#e8f6fb', 11: '#444,#999', 23: '#2a0f3a,#b8261c', 24: '#12324a,#d9a441' };
 const CEIL_MODES = Object.keys(CEIL_NAMES).map(Number);
 const FX = [
   { v: 0, n: 'なし', s: 'Off' },
@@ -64,7 +64,7 @@ const COLOR_LIGHT = new Set([0, 1, 2, 5, 6, 7, 8, 11]);   // 明るい色は黒�
 const MAX_MEM = 50, MAX_SETS = 24, SLOTS = 10;
 const emptySlots = () => Array(SLOTS).fill(null);
 // メモリーの 5 項目: [キー, 最大値, 表示名]（最大値はワールド SphereVersePresetMemory.cs と同じ）
-const MEMF = [['roof', 3, '屋根'], ['ceiling', 23, '天井'], ['fx', 5, 'ポストエフェクト'], ['motion', 14, '照明の動き'], ['color', 15, '照明の色'], ['audiolink', 1, '照明の AudioLink']];   // 2026-10-31 audiolink: 0 off / 1 on (loyさん「WEB設定でAudioLinkのON/OFFもメモリー出来るようにして」)
+const MEMF = [['roof', 3, '屋根'], ['ceiling', 24, '天井'], ['fx', 5, 'ポストエフェクト'], ['motion', 14, '照明の動き'], ['color', 15, '照明の色'], ['audiolink', 1, '照明の AudioLink']];   // 2026-10-31 audiolink: 0 off / 1 on (loyさん「WEB設定でAudioLinkのON/OFFもメモリー出来るようにして」)
 
 /* ---------- ポスターのケース（大きさは今の実ファイルの実測。枚ごとの実寸は data.js の FILESZ） ---------- */
 const rng = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
